@@ -3,10 +3,10 @@
 Este repositório contém um **Dashboard Comercial desenvolvido em Power BI**, utilizando como fonte uma base de dados criada em Excel. O projeto foi construído com foco em análise de vendas, desempenho comercial e insights visuais interativos.
 
 ## 🖼️ Visualização
-
 [Ver na Web]("https://app.powerbi.com/view?r=eyJrIjoiMjExZWI0MDUtZTM0YS00OGU0LWE0MGQtMTQyMzNjNjMyZjI5IiwidCI6ImE4Mjk0YjU5LTBhOTYtNDkwOS05YmU4LTY3N2E4ZWY3MjRjZSJ9")
 
-<img width="1146" height="663" alt="img-dashboard" src="https://github.com/user-attachments/assets/0a59da04-e243-4bea-958b-20d7f87c2556" /
+
+<img width="1146" height="663" alt="img-dashboard" src="https://github.com/user-attachments/assets/0a59da04-e243-4bea-958b-20d7f87c2556" />
 
 
 ## 🗂️ Estrutura da Base de Dados
